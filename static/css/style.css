@@ -465,6 +465,22 @@ body {
 }
 .adminnav-logout:hover { color: #fff; }
 
+/* Dreispaltig (Navigation | Titel | Zum Assistenten) braucht die Kopfzeile rund 1250px,
+   darunter lief sie rechts aus dem Bildschirm (Tablet). Deshalb gestapelt: Titel oben,
+   «Zum Assistenten» rechts daneben, Navigation darunter und umbrechend. */
+@media (max-width: 1300px) {
+  .admin-topbar {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "title  logout"
+      "nav    nav";
+    gap: 10px 14px;
+  }
+  .admin-title { grid-area: title; justify-self: start; text-align: left; }
+  .adminnav-logout { grid-area: logout; }
+  .adminnav { grid-area: nav; justify-self: stretch; flex-wrap: wrap; gap: 10px 14px; }
+}
+
 .admin-wrap {
   max-width: 960px;
   margin: 0 auto;
@@ -692,17 +708,8 @@ body {
 
   .overlay-box { max-width: min(460px, 100% - 32px); padding: 24px 20px; }
 
-  /* Admin-Kopfzeile stapelt auf dem Handy: Titel oben, Navigation darunter, Abmelden rechts. */
-  .admin-topbar {
-    grid-template-columns: 1fr auto;
-    grid-template-areas:
-      "title  logout"
-      "nav    nav";
-    gap: 10px 14px;
-    padding: 12px 16px;
-  }
-  .admin-title { grid-area: title; justify-self: start; text-align: left; font-size: 1.2rem; }
-  .adminnav-logout { grid-area: logout; }
-  .adminnav { grid-area: nav; justify-self: stretch; flex-wrap: wrap; gap: 10px 14px; }
+  /* Admin-Kopfzeile auf dem Handy etwas kompakter (gestapelt ist sie schon ab 1300px). */
+  .admin-topbar { padding: 12px 16px; }
+  .admin-title { font-size: 1.2rem; }
   .admin-table { display: block; overflow-x: auto; white-space: nowrap; }
 }
