@@ -103,6 +103,8 @@ routes_admin.templates.env.globals["intern_offerte"] = ""
 AUFWANDSRECHNER_URL = os.environ.get(
     "AUFWANDSRECHNER_URL", "https://aufwandsrechner.ralfwbalz.ch").rstrip("/")
 routes_admin.templates.env.globals["intern_rechner"] = AUFWANDSRECHNER_URL
+routes_admin.templates.env.globals["intern_lerntutor"] = os.environ.get(
+    "LERNTUTOR_URL", "https://lerntutor.ralfwbalz.ch").rstrip("/")
 # Logo der gemeinsamen Fussleiste (templates/_footer.html, Kopie aus ralfwbalz/).
 templates.env.globals["fuss_logo"] = "/static/img/logo-ralfwbalz.svg"
 

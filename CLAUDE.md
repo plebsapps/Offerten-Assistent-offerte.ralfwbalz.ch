@@ -421,7 +421,7 @@ ein eigenes Login (`ADMIN_USER`, `ADMIN_PASSWORD_HASH`, Flag `admin` im Session-
   10.10.2026 auch «Aufwandsrechner» (https://aufwandsrechner.ralfwbalz.ch). Mit zehn Punkten
   schaltet die Leiste unter 1100px statt 900px auf das Hamburger-Menü; dieselben Werte stehen
   in `~/ralfwbalz` und `~/aufwandsrechner`, dessen Navigation eine Kopie von hier ist.
-- `templates/admin/_intern_nav.html` ist die Leiste zum Wechseln zwischen Fachbeiträgen,
+- `templates/admin/_intern_nav.html` (seit 12.11.2026 mit KI-Lerntutor, Global `intern_lerntutor` in `main.py`) ist die Leiste zum Wechseln zwischen Fachbeiträgen,
   Statistik, diesem Admin und (seit 10.10.2026) dem Admin des Aufwandsrechners
   (`~/aufwandsrechner`, eigenes Projekt). Wie `_footer.html` eine **Kopie aus
   `~/ralfwbalz/templates/`**, die byte-identisch bleiben muss; die Basis-Adressen kommen als
