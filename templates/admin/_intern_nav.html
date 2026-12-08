@@ -1,4 +1,4 @@
-{# Leiste zum Wechseln zwischen den internen Bereichen: Fachbeiträge und Statistik auf
+{# Leiste zum Wechseln zwischen den internen Bereichen: KI-News (Redaktion) und Statistik auf
    ralfwbalz.ch, Admin auf offerte.ralfwbalz.ch, aufwandsrechner.ralfwbalz.ch und
    lerntutor.ralfwbalz.ch (der Lerntutor ist eine Angular-App und baut die Leiste nach).
    Diese Datei liegt identisch in ralfwbalz/templates/, offerte/templates/admin/ und
@@ -22,7 +22,7 @@
   .intern-nav button:hover { color: #FFFFFF; background: none; }
 </style>
 <nav class="intern-nav" aria-label="Interne Bereiche">
-  <a href="{{ intern_haupt }}/redaktion" class="{{ 'aktiv' if intern_aktiv == 'redaktion' else '' }}">Fachbeiträge</a>
+  <a href="{{ intern_haupt }}/redaktion" class="{{ 'aktiv' if intern_aktiv == 'redaktion' else '' }}">KI-News</a>
   <a href="{{ intern_haupt }}/statistik" class="{{ 'aktiv' if intern_aktiv == 'statistik' else '' }}">Statistik</a>
   <a href="{{ intern_offerte }}/admin" class="{{ 'aktiv' if intern_aktiv == 'offerte' else '' }}">Offerten-Assistent</a>
   <a href="{{ intern_rechner }}/admin" class="{{ 'aktiv' if intern_aktiv == 'rechner' else '' }}">Aufwandsrechner</a>
